@@ -4,7 +4,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=900&color=F97316&center=true&vCenter=true&width=800&lines=Apps+multiplataforma+com+.NET+MAUI;Interfaces+modernas+com+XAML;Sites+com+HTML%2C+CSS+e+JavaScript;APIs+e+sistemas+com+PHP+e+MySQL;Cliente+e+servidor+conversando+via+TCP" alt="Frases digitadas" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=900&color=F97316&center=true&vCenter=true&width=800&lines=Apps+multiplataforma+com+.NET+MAUI;Interfaces+modernas+com+XAML;Sites+com+HTML%2C+CSS+e+JavaScript;APIs+e+sistemas+com+PHP+e+MySQL;TCP+com+biblioteca+pr%C3%B3pria+em+C%23;" alt="Frases digitadas" />
 
 <br>
 <br>
