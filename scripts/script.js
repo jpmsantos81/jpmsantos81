@@ -77,6 +77,17 @@ const botaoMenu = document.getElementById("menu-hamburger");
 const nav = document.querySelector("nav");
 
 botaoMenu.addEventListener("click", () => {
-    nav.classList.toggle("ativo");
-    botaoMenu.classList.toggle("ativo");
+    const aberto = nav.classList.toggle("ativo");
+    botaoMenu.classList.toggle("ativo", aberto);
+    botaoMenu.setAttribute("aria-expanded", aberto);
+    botaoMenu.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+});
+
+nav.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+        nav.classList.remove("ativo");
+        botaoMenu.classList.remove("ativo");
+        botaoMenu.setAttribute("aria-expanded", "false");
+        botaoMenu.setAttribute("aria-label", "Abrir menu");
+    });
 });
