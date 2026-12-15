@@ -19,46 +19,25 @@
 </head>
 
 <body>
-    <header>
-        <button class="menu-hamburger" id="menu-hamburger" aria-label="Abrir menu" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-        <nav>
-            <ul>
-                <li><a href="#sobre-mim">Sobre Mim</a></li>
-                <li><a href="#tecnologias">Tecnologias</a></li>
-                <li><a href="#destaques">Destaques</a></li>
-                <li><a href="#trajetoria">Trajetória</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section id="sobre-mim">
-            <h1 class="titulo">sobre mim</h1>
-
-            <div class="conteudo">
-                <div class="foto-container"><img src="imgs/perfil.jpg" alt="Foto de perfil" class="foto-perfil"></div>
-                <p>
-                    Sou desenvolvedor em formação, com experiência prática no desenvolvimento de aplicações web, desktop
-                    e
-                    mobile. Trabalho com tecnologias como HTML, CSS, JavaScript, PHP, C#, .NET, .NET MAUI, XAML e MySQL.
-                    <br>
-                    <br>
-                    Ao longo dos meus projetos, desenvolvi sites, aplicações, APIs e sistemas integrados a bancos de
-                    dados.
-                    Também criei minha própria biblioteca de comunicação TCP em C#, voltada à conexão e troca de
-                    informações
-                    entre aplicações cliente e servidor.
-
-                    <br>
-                    <br>
-                    Tenho experiência com Git e GitHub para versionamento e organização de projetos. Busco evoluir
-                    constantemente como desenvolvedor, aprofundando meus conhecimentos por meio da prática, da
-                    experimentação e da construção de soluções funcionais.
-
-                </p>
+    <header class="site-header" id="site-header"></header>
+    <main class="site-main">
+        <section id="sobre-mim" class="hero">
+            <div class="hero-inner">
+                <div class="section-kicker">Sobre mim · Portfólio</div>
+                <h1 class="titulo hero-title">Desenvolvedor<br>em formação<span>.</span></h1>
+                <img src="imgs/perfil.jpg" alt="Foto de perfil" class="foto-perfil">
+                <div class="hero-copy">
+                    <p>Tenho experiência prática criando aplicações web, desktop e mobile com HTML, CSS, JavaScript,
+                        PHP, C#, .NET, .NET MAUI, XAML e MySQL.</p>
+                    <p>Já desenvolvi sites, aplicativos, APIs e sistemas integrados a bancos de dados. Também criei
+                        uma biblioteca de comunicação TCP em C# para conectar aplicações cliente e servidor.</p>
+                    <p>Uso Git e GitHub para organizar meus projetos e sigo evoluindo por meio da prática e da
+                        construção de soluções funcionais.</p>
+                </div>
+                <div class="hero-actions">
+                    <a class="button-primary" href="projetos/index.html">Explorar projetos</a>
+                    <a class="button-secondary" href="#tecnologias">Ver tecnologias</a>
+                </div>
             </div>
         </section>
 
@@ -85,7 +64,13 @@
         </section>
 
         <section id="destaques">
-            <h1 class="titulo">destaques</h1>
+            <div class="section-heading">
+                <div>
+                    <div class="section-kicker">Trabalhos selecionados</div>
+                    <h2 class="titulo">Destaques<span>.</span></h2>
+                </div>
+                <a class="text-link" href="projetos/index.html">Explorar todos os projetos <span aria-hidden="true">↗</span></a>
+            </div>
             <div class="conteudo">
                 <div id="projetos-scroll-lateral" class="projetos-scroll-lateral">
 
@@ -94,43 +79,42 @@
         </section>
         
         <section id="trajetoria">
-            <h1 class="titulo">Minha trajetória</h1>
-            <p class="trajetoria-intro">Uma linha do tempo para contar minha evolução, ano a ano.</p>
+            <div class="section-kicker">Passo a passo</div>
+            <h2 class="titulo">Minha trajetória<span>.</span></h2>
+            <p class="trajetoria-intro">Uma jornada construída com curiosidade, prática e novos desafios.</p>
             <div class="conteudo">
                 <ol class="trajetoria-lista">
                     <li class="trajetoria-item">
+                        <span class="timeline-dot" aria-hidden="true"></span>
                         <time datetime="2018">2018</time>
-                        <p>Adicione aqui os principais acontecimentos, aprendizados e projetos deste ano.</p>
+                        <p>Adicione aqui os principais momentos, projetos e aprendizados deste ano.</p>
                     </li>
                     <li class="trajetoria-item">
+                        <span class="timeline-dot" aria-hidden="true"></span>
                         <time datetime="2019">2019</time>
-                        <p>Adicione aqui os principais acontecimentos, aprendizados e projetos deste ano.</p>
+                        <p>Adicione aqui os principais momentos, projetos e aprendizados deste ano.</p>
                     </li>
                     <li class="trajetoria-item">
+                        <span class="timeline-dot" aria-hidden="true"></span>
                         <time datetime="2020">2020</time>
-                        <p>Adicione aqui os principais acontecimentos, aprendizados e projetos deste ano.</p>
+                        <p>Adicione aqui os principais momentos, projetos e aprendizados deste ano.</p>
                     </li>
                     <li class="trajetoria-item">
+                        <span class="timeline-dot" aria-hidden="true"></span>
                         <time datetime="2021">2021</time>
-                        <p>Adicione aqui os principais acontecimentos, aprendizados e projetos deste ano.</p>
+                        <p>Adicione aqui os principais momentos, projetos e aprendizados deste ano.</p>
                     </li>
                     <li class="trajetoria-item">
+                        <span class="timeline-dot" aria-hidden="true"></span>
                         <time datetime="2022">2022</time>
-                        <p>Adicione aqui os principais acontecimentos, aprendizados e projetos deste ano.</p>
+                        <p>Adicione aqui os principais momentos, projetos e aprendizados deste ano.</p>
                     </li>
                 </ol>
             </div>
         </section>
-
-        <!-- <section id="projetos">
-            <h1 class="titulo">projetos</h1>
-            <div class="conteudo">
-                <div id="projetos-lista" class="projetos">
-                   
-                </div>
-            </div>
-        </section> -->
     </main>
+    <footer class="site-footer" id="site-footer"></footer>
+    <script src="scripts/site-nav.js"></script>
     <script src="scripts/script.js" type="module"></script>
 </body>
 

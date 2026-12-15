@@ -11,7 +11,7 @@ export const tecnologias = [
     },
     {
         id: 3,
-        nomes: ["Javascript", "JS"],
+        nomes: ["JavaScript", "JS"],
         imagem: "imgs/tecnologias/js.webp"
     },
     {
@@ -61,7 +61,7 @@ export const tecnologias = [
     },
     {
         id: 13,
-        nomes: ["Nuget"],
+        nomes: ["NuGet"],
         imagem: "imgs/tecnologias/nuget.png"
     }
 ];

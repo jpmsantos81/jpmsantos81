@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore os projetos de desenvolvimento de João Paulo por tecnologia e tema.">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsividade.css">
+    <link rel="stylesheet" href="../css/projetos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Hind+Guntur:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <title>Projetos | Portfólio</title>
+</head>
+
+<body>
+    <header class="site-header" id="site-header"></header>
+    <main class="site-main projects-page">
+        <section class="projects-intro">
+            <div class="section-kicker">Ideias que viraram código</div>
+            <h1 class="titulo">Todos os projetos<span>.</span></h1>
+            <p>Explore os trabalhos, pesquise pelo nome ou filtre pelas tecnologias utilizadas.</p>
+        </section>
+
+        <section class="project-browser" aria-label="Buscar e filtrar projetos">
+            <label class="search-label" for="project-search">Buscar projeto</label>
+            <input id="project-search" type="search" placeholder="Ex.: MathPlus, aplicativo, API..." autocomplete="off">
+            <fieldset class="technology-filter">
+                <legend>Filtrar por tecnologia</legend>
+                <div id="technology-filters" class="technology-filter-list"></div>
+            </fieldset>
+            <div class="project-results-bar">
+                <p id="project-results-count" aria-live="polite"></p>
+                <button type="button" class="clear-filters" id="clear-filters">Limpar filtros</button>
+            </div>
+        </section>
+
+        <section class="catalog-section" aria-label="Lista de projetos">
+            <div id="project-catalog" class="project-catalog"></div>
+            <p id="empty-results" class="empty-results" hidden>Nenhum projeto encontrado com esses filtros.</p>
+        </section>
+
+        <section class="project-timeline-section" aria-labelledby="project-timeline-title">
+            <div class="section-kicker">Ao longo do tempo</div>
+            <h2 class="titulo" id="project-timeline-title">Linha do tempo<span>.</span></h2>
+            <p class="timeline-note">As datas podem ser adicionadas no cadastro de cada projeto para organizar a ordem de criação.</p>
+            <ol id="project-timeline" class="project-timeline"></ol>
+        </section>
+    </main>
+    <footer class="site-footer" id="site-footer"></footer>
+    <script src="../scripts/site-nav.js"></script>
+    <script src="../scripts/catalogo.js" type="module"></script>
+</body>
+
+</html>
